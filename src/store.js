@@ -33,7 +33,7 @@ export async function getGuild(guildId) {
       categoryId: (process.env.TICKET_CATEGORY_ID || '').trim() || null,
       logChannelId: (process.env.LOG_CHANNEL_ID || '').trim() || null,
       supportRoleId: (process.env.SUPPORT_ROLE_ID || '').trim() || null,
-      welcome: (process.env.TICKET_MESSAGE || '').trim() || 'Thanks for opening a ticket. Describe what you need and someone from the team will be with you.',
+      welcome: (process.env.TICKET_MESSAGE || '').trim() || '¡Gracias por abrir un ticket! Explicá tu situación y el equipo de soporte te atenderá lo antes posible.',
       counter: 0,
       open: {},
     };
