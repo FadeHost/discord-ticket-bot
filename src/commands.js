@@ -320,5 +320,4 @@ async function closeTicket(channel, closedBy, settings) {
   setTimeout(() => {
     channel.delete('Ticket cerrado').catch(() => {});
   }, 5000);
-      }
-            
+}
